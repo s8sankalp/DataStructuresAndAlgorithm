@@ -91,6 +91,7 @@ To compile and run any of the solutions, you need to have the Java Development K
 | [3501-maximize-active-section-with-trade-ii](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -109,6 +110,7 @@ To compile and run any of the solutions, you need to have the Java Development K
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -697,6 +699,7 @@ To compile and run any of the solutions, you need to have the Java Development K
 | ------- | ------- |
 | [0495-teemo-attacking](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/0495-teemo-attacking/) | Easy |
 | [1260-shift-2d-grid](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/1260-shift-2d-grid/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
