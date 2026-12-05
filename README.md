@@ -95,6 +95,7 @@ To compile and run any of the solutions, you need to have the Java Development K
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -415,6 +416,7 @@ To compile and run any of the solutions, you need to have the Java Development K
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/s8sankalp/DataStructuresAndAlgorithm/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
